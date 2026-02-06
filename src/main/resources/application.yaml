@@ -1,0 +1,19 @@
+server:
+  port: 8099
+spring:
+  application:
+    name: mana-product
+  datasource:
+    url: jdbc:mysql://localhost:3306/mana_product
+    username: root
+    password: Huongthoa051022@
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+        hibernate:
+          temp:
+            use_jdbc_metadata_defaults: false
